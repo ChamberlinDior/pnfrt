@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "PNPE",
+    "slug": "pnpe-frontend-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1635"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "ga.pnpe.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
